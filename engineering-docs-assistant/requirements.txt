@@ -1,0 +1,15 @@
+# Editable install of this package, so `python -m assistant.cli` and
+# `import assistant` work from the repo root without extra PYTHONPATH setup.
+-e .
+
+# Preferred local stack. Every one of these is optional at runtime: the
+# assistant detects what is installed and falls back to a pure-Python
+# implementation for anything missing (see src/assistant/indexes.py).
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+scikit-learn>=1.4
+numpy>=1.26
+
+# Test runner
+pytest>=8.0
